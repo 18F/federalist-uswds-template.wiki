@@ -1,7 +1,6 @@
 Welcome!
 
-The [federalist-uswds-template][uswds-template] repository contains multiple [Federalist] templates. When creating
-an issue, please include the name of template you're using.
+The [federalist-uswds-template][uswds-template] repository contains multiple [Federalist] templates, each on it's own GitHub branch. When creating an issue, please include the name of template you're using.
 
 
 ## Federalist templates
