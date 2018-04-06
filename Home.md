@@ -1,6 +1,8 @@
 Welcome!
 
-The [federalist-uswds-template][uswds-template] repository contains multiple [Federalist] templates, each on it's own GitHub branch. When creating an issue, please include the name of template you're using.
+The [federalist-uswds-template][uswds-template] repository contains multiple [Federalist] templates, each on it's own GitHub branch. When [creating an issue](https://github.com/18F/federalist-uswds-template/issues/new), please include the name of template you're using.
+
+View the [uswds-jekyll theme documentation][uswds-jekyll-docs] for more info on available [layouts] and [customization] options.
 
 
 ## Federalist templates
@@ -16,10 +18,12 @@ The [federalist-uswds-template][uswds-template] repository contains multiple [Fe
   design system principles.
 
 
+[Basic report]: https://github.com/18F/federalist-uswds-template/tree/report-config
+[customization]: https://github.com/18F/uswds-jekyll/#customization
 [Federalist]: https://federalist.18f.gov/
 [Landing page]: https://github.com/18F/federalist-landing-page-template
+[layouts]: https://github.com/18F/uswds-jekyll/#layouts
 [Modern team]: https://github.com/18F/federalist-modern-team-template
 [Redirect]: https://github.com/18F/federalist-uswds-template/tree/redirect-config
-[Basic report]: https://github.com/18F/federalist-uswds-template/tree/report-config
+[uswds-jekyll-docs]: https://github.com/18F/uswds-jekyll/#readme
 [uswds-template]: https://github.com/18F/federalist-uswds-template
-
