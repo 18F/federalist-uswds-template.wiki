@@ -11,7 +11,7 @@ The [federalist-uswds-template][uswds-template] repository contains multiple [Fe
 - [Landing page] - An exciting and engaging single page template designed to
   showcase specific work or a project.
 - [Basic report] - A simple, easy to use setup designed to host multiple pages
-  about a recent report or order.
+  about a recent report or order. ([[docs|Basic-report-template]])
 - [Redirect] - A simple and professional redirect template that follows U.S. web
   design system principles.
 
