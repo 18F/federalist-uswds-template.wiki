@@ -13,7 +13,7 @@ View the [uswds-jekyll theme documentation][uswds-jekyll-docs] for more info on 
 - [Landing page] - An exciting and engaging single page template designed to
   showcase specific work or a project.
 - [Basic report] - A simple, easy to use setup designed to host multiple pages
-  about a recent report or order. ([[docs|Basic-report-template]])
+  about a recent report or order. ([docs](https://federalist-docs.18f.gov/pages/using-federalist/templates/basic-report))
 - [Redirect] - A simple and professional redirect template that follows U.S. web
   design system principles.
 
